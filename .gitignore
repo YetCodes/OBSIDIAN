@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+
+# PyInstaller / Build artifacts
+build/
+dist/
+*.exe
+*.pkg
+*.pyz
+*.toc
+
+# Secrets & local configuration
+.env
+.env.*
+!.env.example
+config.json
+
+# Logs & temporary scan files
+*.log
+*.tmp
+obsidian_scan_*/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
